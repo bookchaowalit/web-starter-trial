@@ -1,6 +1,6 @@
 // Everything a new app renames lives here: change these values first (see README "Start a new app").
 export const site = {
-  name: 'Web Starter',
+  name: 'Web Starter Trial',
   thaiName: 'เว็บตั้งต้น',
   promise: 'จุดเริ่มต้นของเว็บใหม่ที่ผ่านมาตรฐาน design floor ตั้งแต่วันแรก',
   description: 'Next.js static export พร้อม Noto Thai, design-floor tokens, Tailwind v4, Sentry และ CI ครบชุด',
